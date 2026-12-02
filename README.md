@@ -14,5 +14,9 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/)
 
 ```
 uv sync
-uv run mtg-vocab
+uv run start
 ```
+
+## Output
+
+The results will be output to `data/mtg_vocab.csv`
